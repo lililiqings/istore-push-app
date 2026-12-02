@@ -1,0 +1,9 @@
+{
+  "name": "entry",
+  "version": "1.0.0",
+  "description": "istore推送接收端主模块",
+  "main": "",
+  "author": "",
+  "license": "",
+  "dependencies": {}
+}

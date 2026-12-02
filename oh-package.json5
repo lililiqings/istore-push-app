@@ -1,0 +1,6 @@
+{
+  "modelVersion": "6.0.0",
+  "description": "istore推送接收端",
+  "dependencies": {},
+  "devDependencies": {}
+}

@@ -1,0 +1,16 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "istore推送接收端"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "接收 iStoreOS 软路由的推送"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "istore推送"
+    }
+  ]
+}
