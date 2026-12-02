@@ -13,9 +13,12 @@
 *.p12
 *.p7b
 *.cer
+*.csr
 *.jks
 *.keystore
 sign/
+/.sign
+/.ohos
 
 # 临时文件
 *.log
